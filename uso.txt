@@ -1,0 +1,13 @@
+    Indicaciones:
+Desde la terminal del IDE, cmd o powershell.
+1-Crear un entorno virtual
+    python -m venv venv
+
+2-Activar el entorno virtual.
+   env\Scripts\activate
+
+3-Ejecutar la instalación de dependencias.
+    pip install -r requirements.txt
+
+4-Ejecuta el archivo (app.py).
+    python app.py
